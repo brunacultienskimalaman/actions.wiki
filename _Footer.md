@@ -1,1 +1,0 @@
-# Rodapé da pagina.
